@@ -632,6 +632,37 @@
     "Viborg"
    ],
    "begivenheder": 25
+  },
+  {
+   "id": "JzLhx6XGR6gBbS82F",
+   "tid": "2026-11-30T06:00:03Z",
+   "foreninger": [
+    "Aalborg",
+    "Aarhus",
+    "Bornholm",
+    "Egedal-Furesø",
+    "Frederiksberg",
+    "Fyn",
+    "Herning",
+    "Horsens",
+    "Kolding",
+    "Kronjylland",
+    "København",
+    "Køge Bugt",
+    "Landsforeningen",
+    "Nordkøbenhavn",
+    "Nordsjælland",
+    "Næstved",
+    "Roskilde",
+    "Silkeborg",
+    "Sydvestjylland",
+    "Sønderjylland",
+    "Vejle",
+    "Vestegnen",
+    "Vestsjælland",
+    "Viborg"
+   ],
+   "begivenheder": 24
   }
  ],
  "behandlet": [
@@ -663,6 +694,7 @@
   "GpotLrLXcmMiu2L7n",
   "HdSCbJ1VNN7qMRCWv",
   "IlwnA2PIR6tbEk8OZ",
+  "JzLhx6XGR6gBbS82F",
   "K6g7Nbz8TdF78A36E",
   "KEL3eM1LabS3WLOxR",
   "L3KatGGv1Jku96nWQ",
@@ -732,7 +764,7 @@
   "zV457MIVjJYnjCYU1",
   "zz2FSQsbvQfUwolup"
  ],
- "opdateret": "2026-11-27T16:12:36Z",
+ "opdateret": "2026-11-30T18:27:10Z",
  "historik": {
   "koersler": [
    {
