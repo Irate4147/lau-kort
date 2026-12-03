@@ -304,4 +304,23 @@ GEO:55.96432;12.53288
 URL:https://www.facebook.com/events/2165116267430891/
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:1700197318439615@lau-kort
+DTSTAMP:20261202T060003Z
+DTSTART:20261215T173000Z
+DTEND:20261215T193000Z
+SUMMARY:Julemarked med LAU Nordsjælland🎄
+DESCRIPTION:LAU Nordsjælland\n\nLAU Nordsjælland inviterer til en hyggeli
+ g aften i København på julemarked den 15. december.🎅\n\nVi mødes kl.
+  18:30 på Nørreport\, og derfra går turen ned ad Købmagergade og hen t
+ il julemarkedet på Højbro Plads\, og videre til julemarkedet på Gammel 
+ Torv🎄 \n\nUndervejs giver vi varm kakao\, så der er noget at varme fin
+ grene på i vintervejret ❄️ \n\n📍 Mødested: Nørreport\n⏰ Tidspu
+ nkt: 18:30\n\n\nhttps://www.facebook.com/events/1700197318439615/
+CATEGORIES:LAU Nordsjælland
+LOCATION:Højbro Plads\, 1200 København K\, Danmark
+GEO:55.67829;12.57966
+URL:https://www.facebook.com/events/1700197318439615/
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

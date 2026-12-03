@@ -31,4 +31,25 @@ GEO:55.582115647368;12.263479584252
 URL:https://www.facebook.com/events/911424294773164/
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:2418891885589137@lau-kort
+DTSTAMP:20261202T060003Z
+DTSTART:20261219T140000Z
+DTEND:20261219T190000Z
+SUMMARY:Julefrokost LAU Køge Bugt
+DESCRIPTION:LAU Køge Bugt\n\nSå er det tid igen!\n\nTro mod traditionen h
+ older Lau Køge Bugt julefrokost.\n\nPrisen er 200 kr. for medlemmer og 30
+ 0 kr. for ikke-medlemmer. For pengene får du en stor\, lækker julebuffet
+  og alt\, hvad du kan drikke af snaps\, øl og vand.\n\nVelkomst er kl. 15
+ .00\, og der bliver en masse sjove faglige indslag.\n\nTilmelding er nødv
+ endig. Beløbet skal overføres til 0719RY senest søndag den 13. december
+ \, da vi skal bestille maden udefra.\n\nHåber vi ses til en faktisk hygge
+ lig aften.\n\nVel mødt\, vel klædt\n\nKontaktperson\n- Marcus Olsen\n- T
+ lf: 22 53 67 69\n\nhttps://www.facebook.com/events/2418891885589137/
+CATEGORIES:LAU Køge Bugt
+LOCATION:Granhytterne 4\, Greve
+GEO:55.58507;12.32254
+URL:https://www.facebook.com/events/2418891885589137/
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

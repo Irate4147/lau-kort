@@ -5693,7 +5693,7 @@ UID:1647538973659918@lau-kort
 DTSTAMP:20260928T092659Z
 DTSTART:20261203T160000Z
 DTEND:20261203T180000Z
-SUMMARY:LAU København besøger Carlsberg 🍻💙
+SUMMARY:LUKKET FOR TILMELDING - LAU København besøger Carlsberg 🍻💙
 DESCRIPTION:LAU København\n\nHvordan navigerer en global virksomhed mellem
   forretning\, politik og samfund på tværs af lande og kulturer?\n\nKom m
  ed\, når LAU København besøger Carlsberg og får et indblik i arbejdet 
@@ -5705,8 +5705,7 @@ DESCRIPTION:LAU København\n\nHvordan navigerer en global virksomhed mellem
  nser.\n\nVi kommer indenfor hos Carlsberg og hører\, hvordan sa\n\nhttps:
  //www.facebook.com/events/1647538973659918/
 CATEGORIES:LAU København
-LOCATION:J.C. Jacobsensgade 1\, 1799 Copenhagen V\, Denmark\, J. C. Jacobse
- ns Gade 1\, 1799 København V\, Danmark
+LOCATION:J.C. Jacobsensgade 1\, 1799 Copenhagen V\, Denmark
 GEO:55.66678;12.52878
 URL:https://www.facebook.com/events/1647538973659918/
 STATUS:CONFIRMED
@@ -5818,6 +5817,47 @@ URL:https://www.facebook.com/events/1447908064162910/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:1923751668993523@lau-kort
+DTSTAMP:20261203T061927Z
+DTSTART:20261208T170000Z
+DTEND:20261208T190000Z
+SUMMARY:Oplæg med Landsformand Ezekiel Rohde🩵
+DESCRIPTION:LAU Bornholm\n\nFormanden for LAU\, Ezekiel Rohde\, besøger Bo
+ rnholm til et arrangement om\, hvervning af nye medlemmer til foreningen.\
+ n\nHan sætter fokus på hvervningsstrategier\, og hvordan vi bedst muligt
+  får det liberale budskab ud til kommende medlemmer\, så vores forening 
+ kan blive endnu stærkere 🩵\n\nDet foregår på Rønne Bibliotek d. 08.
+ 12.2026\, hvor der vil være mad og forfriskninger til alle 🤩\n\nhttps:
+ //www.facebook.com/events/1923751668993523/
+CATEGORIES:LAU Bornholm
+LOCATION:Rønne Bibliotek
+GEO:55.10176;14.70731
+URL:https://www.facebook.com/events/1923751668993523/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1148942294395176@lau-kort
+DTSTAMP:20261202T060003Z
+DTSTART:20261208T180000Z
+DTEND:20261208T200000Z
+SUMMARY:Hverningsaften i LAU-Kronjylland!
+DESCRIPTION:LAU Kronjylland\n\nHvervningsaften i LAU Kronjylland!\n\nHvorda
+ n får vi endnu flere unge med i LAU Kronjylland? Og hvordan sikrer vi\, a
+ t vores lokalforening fortsat vokser?\n\nTirsdag den 8. december kl. 19.00
+  inviterer vi til en hvervningsaften\, hvor vi sammen skal lægge en strat
+ egi for vores kommende hvervningsindsats.\n\nVi skal blandt andet diskuter
+ e nye hvervningsinitiativer\, planlægge kommende aktiviteter og udveksle 
+ idéer til\, hvordan vi kan gøre LAU Kronjylland endnu mere synlig blandt
+  unge i lokalområdet.\n\nUanset om du har erfaring med hvervning eller bl
+ ot har lyst til at bidrage med gode idéer\, er du mere en\n\nhttps://www.
+ facebook.com/events/1148942294395176/
+CATEGORIES:LAU Kronjylland
+LOCATION:Dronningborg Bibliotek
+GEO:56.47181;10.06582
+URL:https://www.facebook.com/events/1148942294395176/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:993044177210030@lau-kort
 DTSTAMP:20261123T060004Z
 DTSTART:20261209T173000Z
@@ -5834,27 +5874,6 @@ CATEGORIES:LAU Nordsjælland
 LOCATION:KulturStationen\, Humlebæk
 GEO:55.96432;12.53288
 URL:https://www.facebook.com/events/993044177210030/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:1586084473322283@lau-kort
-DTSTAMP:20261109T060003Z
-DTSTART:20261211T170000Z
-DTEND:20261213T170000Z
-SUMMARY:Hyttetur med LAU NordKBH
-DESCRIPTION:LAU Nordkøbenhavn\n\nTilmelding foregår her: https://docs.goo
- gle.com/forms/d/e/1FAIpQLSfNVgYpkNgmCJQExOg4FrfslME95N1p4WwbXMiYN2SmIXI1pA
- /viewform?usp=publish-editor\nVI GLÆDER OS SÅ MEGET!\nVi har fået mulig
- hed for at leje en hytte den 11. til 13. december og vi vil gerne have dig
-  med.\n\nDer er begrænsede pladser så skynd dig at melde dig til!!\n\nPa
- rkering foregår på grunden for op til 6 biler.\nMan kan ligeledes parker
- e på græsset syd for grusvejen\, lige før hytten.\nHele turen inkl. fæ
- lles transport er gratis\, da vi har fået penge af DUF\, dog ikke til alk
- ohol😉\n\nhttps://www.facebook.com/events/1586084473322283/
-CATEGORIES:LAU Nordkøbenhavn
-LOCATION:Herslevvej 47\, 4000 Roskilde\, Danmark
-GEO:55.67573;11.96887
-URL:https://www.facebook.com/events/1586084473322283/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -5915,7 +5934,7 @@ DESCRIPTION:LAU Aarhus\n\nSå er det tid til årets julefrokost! Vi glæder
  nemtilmeld.dk/6/ \n\nLink kan også findes nedenfor.\n\nVi glæder os til 
  julehygge med jer!\n\nhttps://www.facebook.com/events/3973879779421861/
 CATEGORIES:LAU Aarhus
-LOCATION:Zanders
+LOCATION:Zanders\, Klostertorvet 7\, 8000 Aarhus C\, Danmark
 GEO:56.158156699886;10.206086933613
 URL:https://www.facebook.com/events/3973879779421861/
 STATUS:CONFIRMED
@@ -5957,6 +5976,25 @@ CATEGORIES:LAU Nordsjælland
 LOCATION:KulturStationen\, Humlebæk
 GEO:55.96432;12.53288
 URL:https://www.facebook.com/events/2165116267430891/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1700197318439615@lau-kort
+DTSTAMP:20261202T060003Z
+DTSTART:20261215T173000Z
+DTEND:20261215T193000Z
+SUMMARY:Julemarked med LAU Nordsjælland🎄
+DESCRIPTION:LAU Nordsjælland\n\nLAU Nordsjælland inviterer til en hyggeli
+ g aften i København på julemarked den 15. december.🎅\n\nVi mødes kl.
+  18:30 på Nørreport\, og derfra går turen ned ad Købmagergade og hen t
+ il julemarkedet på Højbro Plads\, og videre til julemarkedet på Gammel 
+ Torv🎄 \n\nUndervejs giver vi varm kakao\, så der er noget at varme fin
+ grene på i vintervejret ❄️ \n\n📍 Mødested: Nørreport\n⏰ Tidspu
+ nkt: 18:30\n\n\nhttps://www.facebook.com/events/1700197318439615/
+CATEGORIES:LAU Nordsjælland
+LOCATION:Højbro Plads\, 1200 København K\, Danmark
+GEO:55.67829;12.57966
+URL:https://www.facebook.com/events/1700197318439615/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -6013,6 +6051,27 @@ DESCRIPTION:LAU Nordkøbenhavn\n\nJuleafslutning med et oplæg fra vores so
  k.com/events/4768254920081901/
 CATEGORIES:LAU Nordkøbenhavn
 URL:https://www.facebook.com/events/4768254920081901/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2418891885589137@lau-kort
+DTSTAMP:20261202T060003Z
+DTSTART:20261219T140000Z
+DTEND:20261219T190000Z
+SUMMARY:Julefrokost LAU Køge Bugt
+DESCRIPTION:LAU Køge Bugt\n\nSå er det tid igen!\n\nTro mod traditionen h
+ older Lau Køge Bugt julefrokost.\n\nPrisen er 200 kr. for medlemmer og 30
+ 0 kr. for ikke-medlemmer. For pengene får du en stor\, lækker julebuffet
+  og alt\, hvad du kan drikke af snaps\, øl og vand.\n\nVelkomst er kl. 15
+ .00\, og der bliver en masse sjove faglige indslag.\n\nTilmelding er nødv
+ endig. Beløbet skal overføres til 0719RY senest søndag den 13. december
+ \, da vi skal bestille maden udefra.\n\nHåber vi ses til en faktisk hygge
+ lig aften.\n\nVel mødt\, vel klædt\n\nKontaktperson\n- Marcus Olsen\n- T
+ lf: 22 53 67 69\n\nhttps://www.facebook.com/events/2418891885589137/
+CATEGORIES:LAU Køge Bugt
+LOCATION:Granhytterne 4\, Greve
+GEO:55.58507;12.32254
+URL:https://www.facebook.com/events/2418891885589137/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
