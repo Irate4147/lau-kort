@@ -726,6 +726,22 @@ URL:https://www.facebook.com/events/1664590761713616/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:2959102964489468@lau-kort
+DTSTAMP:20261204T142141Z
+DTSTART:20261210T173000Z
+DTEND:20261210T193000Z
+SUMMARY:Hvervningsaften
+DESCRIPTION:LAU Nordkøbenhavn\n\nKom til hvervningsaften med LAU Nordkøbe
+ nhavn. Oscar Ferraro kommer og holder et oplæg om hvervning. Der vil samt
+ idig være god forplejning og aftensmad. Vi glæder os til en hyggelig aft
+ en.\n\nhttps://www.facebook.com/events/2959102964489468/
+CATEGORIES:LAU Nordkøbenhavn
+LOCATION:Lyngby Rådhus
+GEO:55.767995289624;12.50390318701
+URL:https://www.facebook.com/events/2959102964489468/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:4768254920081901@lau-kort
 DTSTAMP:20261106T060003Z
 DTSTART:20261217T180000Z
@@ -757,7 +773,7 @@ UID:1571024191370316@lau-kort
 DTSTAMP:20260928T121718Z
 DTSTART:20270122T180000Z
 DTEND:20270124T180000Z
-SUMMARY:Politisk kursus
+SUMMARY:Politisk kursus - Taleskrivning & SoMe
 DESCRIPTION:Landsforeningen\n\nMere information følger snarest...\n\nhttps
  ://www.facebook.com/events/1571024191370316/
 CATEGORIES:Landsforeningen

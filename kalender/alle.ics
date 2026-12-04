@@ -5871,32 +5871,26 @@ DESCRIPTION:LAU Nordsjælland\n\nKom med\, når Victor Galland\, LAU's Øko
  å den 9. december i LAU Nordsjælland.🌟\n\nhttps://www.facebook.com/ev
  ents/993044177210030/
 CATEGORIES:LAU Nordsjælland
-LOCATION:KulturStationen\, Humlebæk
+LOCATION:KulturStationen\, Humlebæk\, Humlebæk Center 44\, 3050 Humlebæk
+ \, Danmark
 GEO:55.96432;12.53288
 URL:https://www.facebook.com/events/993044177210030/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:1761006368332778@lau-kort
-DTSTAMP:20261120T060003Z
-DTSTART:20261211T180000Z
-DTEND:20261211T200000Z
-SUMMARY:Julefest
-DESCRIPTION:LAU Fyn\n\n🎄🎅 JULEFEST MED LAU FYN! 🍻🎁\n\nJulen næ
- rmer sig\, og det skal selvfølgelig fejres med en ordentlig julefest hos 
- LAU Fyn! 🥳\n\nVi inviterer derfor til en hyggelig og festlig aften i vo
- res nye lokaler\, hvor der er lagt op til masser af julehygge\, kolde øl 
- og godt selskab! 🍻\n\n🎁 Hvad kan du glæde dig til?\n\n* 🎟️ Tom
- bola med fede præmier!\n* 🎤 Upcoming komiker Victor Cort \n* 🍺 Bill
- ige øl og god julestemning\n* 🎄 Masser af hygge og mulighed for at mø
- de nye mennesker!\n\n📅 Dato: Fredag den 11. december\n\n🕖 Tid: Kl. 1
- 9.00\n\n📍 Sted: Filosofhaven 42\, 3. sal\, Odense\n\nALLE er velkomne! 
- 💙\n\nDu behøver hverken være medl\n\nhttps://www.facebook.com/events/
- 1761006368332778/
-CATEGORIES:LAU Fyn
-LOCATION:Filosofhaven 42.3\, Filosofhaven 34\, 5000 Odense C\, Danmark
-GEO:55.39343;10.38302
-URL:https://www.facebook.com/events/1761006368332778/
+UID:2959102964489468@lau-kort
+DTSTAMP:20261204T142141Z
+DTSTART:20261210T173000Z
+DTEND:20261210T193000Z
+SUMMARY:Hvervningsaften
+DESCRIPTION:LAU Nordkøbenhavn\n\nKom til hvervningsaften med LAU Nordkøbe
+ nhavn. Oscar Ferraro kommer og holder et oplæg om hvervning. Der vil samt
+ idig være god forplejning og aftensmad. Vi glæder os til en hyggelig aft
+ en.\n\nhttps://www.facebook.com/events/2959102964489468/
+CATEGORIES:LAU Nordkøbenhavn
+LOCATION:Lyngby Rådhus
+GEO:55.767995289624;12.50390318701
+URL:https://www.facebook.com/events/2959102964489468/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -5934,7 +5928,7 @@ DESCRIPTION:LAU Aarhus\n\nSå er det tid til årets julefrokost! Vi glæder
  nemtilmeld.dk/6/ \n\nLink kan også findes nedenfor.\n\nVi glæder os til 
  julehygge med jer!\n\nhttps://www.facebook.com/events/3973879779421861/
 CATEGORIES:LAU Aarhus
-LOCATION:Zanders\, Klostertorvet 7\, 8000 Aarhus C\, Danmark
+LOCATION:Zanders
 GEO:56.158156699886;10.206086933613
 URL:https://www.facebook.com/events/3973879779421861/
 STATUS:CONFIRMED
@@ -6091,7 +6085,7 @@ DESCRIPTION:LAU Kronjylland\n\nÅrets juleafslutning i LAU Kronjylland!
   del af foreningen længe\, håber vi\, at du har lyst til at komme og \n\
  nhttps://www.facebook.com/events/1491949499099472/
 CATEGORIES:LAU Kronjylland
-LOCATION:Operaen Randers\, Vester Kirkestræde 12\, 8900 Randers\, Denmark
+LOCATION:Operaen Randers
 GEO:56.459376682414;10.034218494033
 URL:https://www.facebook.com/events/1491949499099472/
 STATUS:CONFIRMED
@@ -6115,7 +6109,7 @@ UID:1571024191370316@lau-kort
 DTSTAMP:20260928T121718Z
 DTSTART:20270122T180000Z
 DTEND:20270124T180000Z
-SUMMARY:Politisk kursus
+SUMMARY:Politisk kursus - Taleskrivning & SoMe
 DESCRIPTION:Landsforeningen\n\nMere information følger snarest...\n\nhttps
  ://www.facebook.com/events/1571024191370316/
 CATEGORIES:Landsforeningen
