@@ -288,4 +288,59 @@ GEO:55.86512;9.84654
 URL:https://www.facebook.com/events/2085631105453693/
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:3344278685960611@lau-kort
+DTSTAMP:20261207T060003Z
+DTSTART:20261211T180000Z
+DTEND:20261211T200000Z
+SUMMARY:LAU Horsens - Hyggeaften med pizza\, brætspil og drikkevarer
+DESCRIPTION:LAU Horsens\n\nDecember er her\, og vi skal selvfølgelig hygge
+  lidt inden nytår.\nDerfor har vi planlagt et hyggeligt socialt arrangeme
+ nt med pizza\, sodavand og øl - foreningen giver 😉\nVi tager også vor
+ es nye brætspil med.\nKom og hyg!\n\nSted og tid: Horsens Amatør Teater 
+ - kl. 19.00 d. 11/12\n\nhttps://www.facebook.com/events/3344278685960611/
+CATEGORIES:LAU Horsens
+LOCATION:Horsens Amatør Teater - www.hoat.dk
+GEO:55.86552;9.84518
+URL:https://www.facebook.com/events/3344278685960611/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1141745295132677@lau-kort
+DTSTAMP:20261207T060003Z
+DTSTART:20261216T181500Z
+DTEND:20261216T201500Z
+SUMMARY:LAU Horsens - Juleoplæg med kultur- og ligestillingsordfører Ella
+  Nellemann
+DESCRIPTION:LAU Horsens\n\nSå er der planlagt et nyt juleoplæg\, med selv
+ este Ella Nellemann\, LAUs kultur- og ligestillingsordfører.\nHun vil nem
+ lig komme og holde oplæg om ligestilling\, eller mangel på samme.\n\nDer
+  vil være gratis øl og sodavand til arrangementet.\nSted og tid: Horsens
+  Amatør Teater - Den 16/12 kl. 19.15\n\nhttps://www.facebook.com/events/1
+ 141745295132677/
+CATEGORIES:LAU Horsens
+LOCATION:Horsens Amatør Teater - www.hoat.dk
+GEO:55.86552;9.84518
+URL:https://www.facebook.com/events/1141745295132677/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1138004849149540@lau-kort
+DTSTAMP:20261207T060003Z
+DTSTART:20261220T150000Z
+DTEND:20261220T170000Z
+SUMMARY:LAU Horsens - Julehygge
+DESCRIPTION:LAU Horsens\n\nJulen er kommet! Og det skal vi jo selvfølgelig
+  også fejre.\nDerfor holder vi en "Julehyggeaften" med øl\, sodavand og 
+ last\, but not least\, julekager!\nVi håber på at få nogle medlemmer ud
+  til et super hyggeligt arrangement - med god julestemning.\n\nSted og tid
+ : Horsens Amatør Teater - D. 20/12 kl. 16.00\n\nhttps://www.facebook.com/
+ events/1138004849149540/
+CATEGORIES:LAU Horsens
+LOCATION:Horsens Amatør Teater - www.hoat.dk\, Allégade 16B (Indgang fra 
+ Håndværkergården (Gratis P-plads))\, 8700 Horsens\, Denmark
+GEO:55.86552;9.84518
+URL:https://www.facebook.com/events/1138004849149540/
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

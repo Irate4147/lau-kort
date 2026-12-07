@@ -5852,7 +5852,7 @@ DESCRIPTION:LAU Kronjylland\n\nHvervningsaften i LAU Kronjylland!\n\nHvorda
  ot har lyst til at bidrage med gode idéer\, er du mere en\n\nhttps://www.
  facebook.com/events/1148942294395176/
 CATEGORIES:LAU Kronjylland
-LOCATION:Dronningborg Bibliotek
+LOCATION:Dronningborg Bibliotek\, Udbyhøjvej 81\, 8930 Randers\, Denmark
 GEO:56.47181;10.06582
 URL:https://www.facebook.com/events/1148942294395176/
 STATUS:CONFIRMED
@@ -5871,8 +5871,7 @@ DESCRIPTION:LAU Nordsjælland\n\nKom med\, når Victor Galland\, LAU's Øko
  å den 9. december i LAU Nordsjælland.🌟\n\nhttps://www.facebook.com/ev
  ents/993044177210030/
 CATEGORIES:LAU Nordsjælland
-LOCATION:KulturStationen\, Humlebæk\, Humlebæk Center 44\, 3050 Humlebæk
- \, Danmark
+LOCATION:KulturStationen\, Humlebæk
 GEO:55.96432;12.53288
 URL:https://www.facebook.com/events/993044177210030/
 STATUS:CONFIRMED
@@ -5891,6 +5890,29 @@ CATEGORIES:LAU Nordkøbenhavn
 LOCATION:Lyngby Rådhus
 GEO:55.767995289624;12.50390318701
 URL:https://www.facebook.com/events/2959102964489468/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1761006368332778@lau-kort
+DTSTAMP:20261120T060003Z
+DTSTART:20261211T180000Z
+DTEND:20261211T200000Z
+SUMMARY:Julefest
+DESCRIPTION:LAU Fyn\n\n🎄🎅 JULEFEST MED LAU FYN! 🍻🎁\n\nJulen næ
+ rmer sig\, og det skal selvfølgelig fejres med en ordentlig julefest hos 
+ LAU Fyn! 🥳\n\nVi inviterer derfor til en hyggelig og festlig aften i vo
+ res nye lokaler\, hvor der er lagt op til masser af julehygge\, kolde øl 
+ og godt selskab! 🍻\n\n🎁 Hvad kan du glæde dig til?\n\n* 🎟️ Tom
+ bola med fede præmier!\n* 🎤 Upcoming komiker Victor Cort \n* 🍺 Bill
+ ige øl og god julestemning\n* 🎄 Masser af hygge og mulighed for at mø
+ de nye mennesker!\n\n📅 Dato: Fredag den 11. december\n\n🕖 Tid: Kl. 1
+ 9.00\n\n📍 Sted: Filosofhaven 42\, 3. sal\, Odense\n\nALLE er velkomne! 
+ 💙\n\nDu behøver hverken være medl\n\nhttps://www.facebook.com/events/
+ 1761006368332778/
+CATEGORIES:LAU Fyn
+LOCATION:Filosofhaven 42.3
+GEO:55.39343;10.38302
+URL:https://www.facebook.com/events/1761006368332778/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -5916,6 +5938,23 @@ URL:https://www.facebook.com/events/2071150373568941/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:3344278685960611@lau-kort
+DTSTAMP:20261207T060003Z
+DTSTART:20261211T180000Z
+DTEND:20261211T200000Z
+SUMMARY:LAU Horsens - Hyggeaften med pizza\, brætspil og drikkevarer
+DESCRIPTION:LAU Horsens\n\nDecember er her\, og vi skal selvfølgelig hygge
+  lidt inden nytår.\nDerfor har vi planlagt et hyggeligt socialt arrangeme
+ nt med pizza\, sodavand og øl - foreningen giver 😉\nVi tager også vor
+ es nye brætspil med.\nKom og hyg!\n\nSted og tid: Horsens Amatør Teater 
+ - kl. 19.00 d. 11/12\n\nhttps://www.facebook.com/events/3344278685960611/
+CATEGORIES:LAU Horsens
+LOCATION:Horsens Amatør Teater - www.hoat.dk
+GEO:55.86552;9.84518
+URL:https://www.facebook.com/events/3344278685960611/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:3973879779421861@lau-kort
 DTSTAMP:20261118T060003Z
 DTSTART:20261212T170000Z
@@ -5928,7 +5967,7 @@ DESCRIPTION:LAU Aarhus\n\nSå er det tid til årets julefrokost! Vi glæder
  nemtilmeld.dk/6/ \n\nLink kan også findes nedenfor.\n\nVi glæder os til 
  julehygge med jer!\n\nhttps://www.facebook.com/events/3973879779421861/
 CATEGORIES:LAU Aarhus
-LOCATION:Zanders
+LOCATION:Zanders\, Klostertorvet 7\, 8000 Aarhus C\, Danmark
 GEO:56.158156699886;10.206086933613
 URL:https://www.facebook.com/events/3973879779421861/
 STATUS:CONFIRMED
@@ -5950,7 +5989,7 @@ DESCRIPTION:LAU København\n\nNu er det endelig tid til LAU Københavns leg
  hygge til en ordentlig fest.\n\n📅 12. december 2026 kl. 18.30  \n\n📍
   La B\n\nhttps://www.facebook.com/events/1101595465912804/
 CATEGORIES:LAU København
-LOCATION:La Boucherie
+LOCATION:La Boucherie\, Vestergade 10\, 1456 København K\, Danmark
 GEO:55.67792;12.57058
 URL:https://www.facebook.com/events/1101595465912804/
 STATUS:CONFIRMED
@@ -5989,6 +6028,25 @@ CATEGORIES:LAU Nordsjælland
 LOCATION:Højbro Plads\, 1200 København K\, Danmark
 GEO:55.67829;12.57966
 URL:https://www.facebook.com/events/1700197318439615/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1141745295132677@lau-kort
+DTSTAMP:20261207T060003Z
+DTSTART:20261216T181500Z
+DTEND:20261216T201500Z
+SUMMARY:LAU Horsens - Juleoplæg med kultur- og ligestillingsordfører Ella
+  Nellemann
+DESCRIPTION:LAU Horsens\n\nSå er der planlagt et nyt juleoplæg\, med selv
+ este Ella Nellemann\, LAUs kultur- og ligestillingsordfører.\nHun vil nem
+ lig komme og holde oplæg om ligestilling\, eller mangel på samme.\n\nDer
+  vil være gratis øl og sodavand til arrangementet.\nSted og tid: Horsens
+  Amatør Teater - Den 16/12 kl. 19.15\n\nhttps://www.facebook.com/events/1
+ 141745295132677/
+CATEGORIES:LAU Horsens
+LOCATION:Horsens Amatør Teater - www.hoat.dk
+GEO:55.86552;9.84518
+URL:https://www.facebook.com/events/1141745295132677/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -6069,6 +6127,18 @@ URL:https://www.facebook.com/events/2418891885589137/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:1169391449138438@lau-kort
+DTSTAMP:20261207T060003Z
+DTSTART:20261219T160000Z
+DTEND:20261219T180000Z
+SUMMARY:Julefrokost
+DESCRIPTION:LAU Roskilde\n\nMere information senere\n\nhttps://www.facebook
+ .com/events/1169391449138438/
+CATEGORIES:LAU Roskilde
+URL:https://www.facebook.com/events/1169391449138438/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:1491949499099472@lau-kort
 DTSTAMP:20261127T060003Z
 DTSTART:20261219T180000Z
@@ -6088,6 +6158,25 @@ CATEGORIES:LAU Kronjylland
 LOCATION:Operaen Randers
 GEO:56.459376682414;10.034218494033
 URL:https://www.facebook.com/events/1491949499099472/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1138004849149540@lau-kort
+DTSTAMP:20261207T060003Z
+DTSTART:20261220T150000Z
+DTEND:20261220T170000Z
+SUMMARY:LAU Horsens - Julehygge
+DESCRIPTION:LAU Horsens\n\nJulen er kommet! Og det skal vi jo selvfølgelig
+  også fejre.\nDerfor holder vi en "Julehyggeaften" med øl\, sodavand og 
+ last\, but not least\, julekager!\nVi håber på at få nogle medlemmer ud
+  til et super hyggeligt arrangement - med god julestemning.\n\nSted og tid
+ : Horsens Amatør Teater - D. 20/12 kl. 16.00\n\nhttps://www.facebook.com/
+ events/1138004849149540/
+CATEGORIES:LAU Horsens
+LOCATION:Horsens Amatør Teater - www.hoat.dk\, Allégade 16B (Indgang fra 
+ Håndværkergården (Gratis P-plads))\, 8700 Horsens\, Denmark
+GEO:55.86552;9.84518
+URL:https://www.facebook.com/events/1138004849149540/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
