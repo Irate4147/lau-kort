@@ -5871,9 +5871,32 @@ DESCRIPTION:LAU Nordsjælland\n\nKom med\, når Victor Galland\, LAU's Øko
  å den 9. december i LAU Nordsjælland.🌟\n\nhttps://www.facebook.com/ev
  ents/993044177210030/
 CATEGORIES:LAU Nordsjælland
-LOCATION:KulturStationen\, Humlebæk
+LOCATION:KulturStationen\, Humlebæk\, Humlebæk Center 44\, 3050 Humlebæk
+ \, Danmark
 GEO:55.96432;12.53288
 URL:https://www.facebook.com/events/993044177210030/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1747112496977072@lau-kort
+DTSTAMP:20261209T060003Z
+DTSTART:20261210T170000Z
+DTEND:20261210T190000Z
+SUMMARY:Oplæg v/ Asta S. Georgsen - Udlændinge- og Integrationsordfører
+DESCRIPTION:LAU Roskilde\n\nLAU ROSKILDE FÅR BESØG AF ASTA SOPHIE GEORGSE
+ N!\n\nFra roepolakkerne til ukrainerne – hvordan har indvandringen forme
+ t Danmark?\n\nIndvandring og integration er nogle af de mest omdiskuterede
+  emner i dansk politik. Men indvandring er langt fra et nyt fænomen. Genn
+ em mere end 100 år er mennesker kommet til Danmark af vidt forskellige å
+ rsager – for at arbejde\, skabe en bedre fremtid eller flygte fra krig.\
+ n\nMen hvad kan historien lære os om nutidens udlændingepolitik?\n\nDet 
+ skal vi blive meget klogere på\, når LAU Roskilde får besøg af Asta So
+ phie Georgsen\, LAU’s udlændinge- og integrationsordfører!\n\nA\n\nhtt
+ ps://www.facebook.com/events/1747112496977072/
+CATEGORIES:LAU Roskilde
+LOCATION:Byens hus - Roskilde
+GEO:55.641591306591;12.08017500438
+URL:https://www.facebook.com/events/1747112496977072/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -5967,7 +5990,7 @@ DESCRIPTION:LAU Aarhus\n\nSå er det tid til årets julefrokost! Vi glæder
  nemtilmeld.dk/6/ \n\nLink kan også findes nedenfor.\n\nVi glæder os til 
  julehygge med jer!\n\nhttps://www.facebook.com/events/3973879779421861/
 CATEGORIES:LAU Aarhus
-LOCATION:Zanders\, Klostertorvet 7\, 8000 Aarhus C\, Danmark
+LOCATION:Zanders
 GEO:56.158156699886;10.206086933613
 URL:https://www.facebook.com/events/3973879779421861/
 STATUS:CONFIRMED
@@ -5989,7 +6012,7 @@ DESCRIPTION:LAU København\n\nNu er det endelig tid til LAU Københavns leg
  hygge til en ordentlig fest.\n\n📅 12. december 2026 kl. 18.30  \n\n📍
   La B\n\nhttps://www.facebook.com/events/1101595465912804/
 CATEGORIES:LAU København
-LOCATION:La Boucherie\, Vestergade 10\, 1456 København K\, Danmark
+LOCATION:La Boucherie
 GEO:55.67792;12.57058
 URL:https://www.facebook.com/events/1101595465912804/
 STATUS:CONFIRMED
