@@ -853,4 +853,26 @@ GEO:55.67792;12.57058
 URL:https://www.facebook.com/events/1101595465912804/
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:1972682027044447@lau-kort
+DTSTAMP:20261211T060004Z
+DTSTART:20270110T080000Z
+DTEND:20270110T100000Z
+SUMMARY:LAU København tager til Nytårskur & Liberalt Seminar 🇩🇰
+DESCRIPTION:LAU København\n\nStart 2027 i godt liberalt selskab! 🇩🇰\
+ n\nDen 10. januar afholder LAU’s landsforening Nytårskur & Liberalt Sem
+ inar med danskhed som årets tema\, og selvfølgelig tager vi fra LAU Køb
+ enhavn også afsted!\n\nDet bliver en spændende dag med politiske diskuss
+ ioner\, nye perspektiver på danskhed og en god mulighed for at lære LAU
+ ’ere fra hele landet at kende.\n\nEr du ny i LAU\, eller har du endnu ik
+ ke været med til et landsarrangement\, er det her en oplagt mulighed for 
+ at opleve\, hvad der sker uden for lokalforeningen. Vi mødes på Flinthol
+ m Station og følges derind\, så du ikke behøver at tage afsted alene.\n
+ \n\n\nhttps://www.facebook.com/events/1972682027044447/
+CATEGORIES:LAU København
+LOCATION:Flintholm St
+GEO:55.685809097337;12.498738406415
+URL:https://www.facebook.com/events/1972682027044447/
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

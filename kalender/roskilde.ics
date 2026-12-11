@@ -1172,8 +1172,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1747112496977072@lau-kort
 DTSTAMP:20261209T060003Z
-DTSTART:20261210T170000Z
-DTEND:20261210T190000Z
+DTSTART:20261217T170000Z
+DTEND:20261217T190000Z
 SUMMARY:Oplæg v/ Asta S. Georgsen - Udlændinge- og Integrationsordfører
 DESCRIPTION:LAU Roskilde\n\nLAU ROSKILDE FÅR BESØG AF ASTA SOPHIE GEORGSE
  N!\n\nFra roepolakkerne til ukrainerne – hvordan har indvandringen forme
@@ -1186,7 +1186,8 @@ DESCRIPTION:LAU Roskilde\n\nLAU ROSKILDE FÅR BESØG AF ASTA SOPHIE GEORGSE
  phie Georgsen\, LAU’s udlændinge- og integrationsordfører!\n\nA\n\nhtt
  ps://www.facebook.com/events/1747112496977072/
 CATEGORIES:LAU Roskilde
-LOCATION:Byens hus - Roskilde
+LOCATION:Byens hus - Roskilde\, Stændertorvet 1 D\, 4000 Roskilde\, Denmar
+ k
 GEO:55.641591306591;12.08017500438
 URL:https://www.facebook.com/events/1747112496977072/
 STATUS:CONFIRMED
@@ -1196,10 +1197,21 @@ UID:1169391449138438@lau-kort
 DTSTAMP:20261207T060003Z
 DTSTART:20261219T160000Z
 DTEND:20261219T180000Z
-SUMMARY:Julefrokost
-DESCRIPTION:LAU Roskilde\n\nMere information senere\n\nhttps://www.facebook
- .com/events/1169391449138438/
+SUMMARY:LAU Roskilde x Hyggeklubben - lidt bedre end en middelmådig julefr
+ okost.
+DESCRIPTION:LAU Roskilde\n\n🎄 LAU Roskilde x Hyggeklubben – lidt bedre
+  end en middelmådig julefrokost 🎄\n\nLAU Roskilde og Hyggeklubben slå
+ r kræfterne sammen til en julefrokost!\n\nVi har sørget for et program i
+  absolut verdensklasse (ifølge os selv):\n\n- Taler\, som måske endda er
+  værd at høre.\n- Underholdende indslag af tvivlsom kvalitet.\n- GRATIS 
+ MAD.\n- GRATIS ALKOHOL.\n- Julestemning i absurd store mængder.\n\nHvor: 
+ Byens hus i Roskilde. lokalet: Under Gulvtæppet.\n\nPris: 0 kr. - ja\, du
+  læste rigtigt.\n\nMax. 30 deltagere (først til mølle)\n\nVI SES TIL ET
+  BRAG AF EN JULEFROKOST! 🎄🥳\n\nhttps://www.facebook.com/events/11693
+ 91449138438/
 CATEGORIES:LAU Roskilde
+LOCATION:Byens hus - Roskilde
+GEO:55.641591306591;12.08017500438
 URL:https://www.facebook.com/events/1169391449138438/
 STATUS:CONFIRMED
 END:VEVENT
@@ -1209,8 +1221,16 @@ DTSTAMP:20260928T121718Z
 DTSTART:20270110T090000Z
 DTEND:20270110T170000Z
 SUMMARY:Nytårskur og Liberalt Seminar om Danskhed 🇩🇰
-DESCRIPTION:Landsforeningen\n\nMere information følger snarest...\n\nhttps
- ://www.facebook.com/events/2150385339246072/
+DESCRIPTION:Landsforeningen\n\n\nSæt et kæmpe (!) kryds i kalenderen søn
+ dag d. 10. januar\, hvor vi afholder nytårskur og efterfølgende Liberalt
+  Seminar om danskhed. \n\n\n\nUdover LAU’ere har vi inviteret en del and
+ re\, herunder gode folk fra LA\, folkevalgte\, CEPOS etc\,. til nytårskur
+ en\, hvor der vil blive holdt et par taler og være tid til mingling og at
+  skåle i et glas champagne. Det nye år skydes med andre ord i gang!\n\n\
+ nI forlængelse af nytårskuren afholder vi Liberalt Seminar med temaet 
+ “Danskhed”. Her vil dygtige oplægsholdere give deres perspektiv på\,
+  hvordan de definerer danskhed\, samt eventuelle dilemmaer i forbindelse m
+ e\n\nhttps://www.facebook.com/events/2150385339246072/
 CATEGORIES:Landsforeningen
 LOCATION:Landgreven 3\, 1301 København K\, Danmark
 GEO:55.68288;12.58555

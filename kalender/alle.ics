@@ -5878,28 +5878,6 @@ URL:https://www.facebook.com/events/993044177210030/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:1747112496977072@lau-kort
-DTSTAMP:20261209T060003Z
-DTSTART:20261210T170000Z
-DTEND:20261210T190000Z
-SUMMARY:Oplæg v/ Asta S. Georgsen - Udlændinge- og Integrationsordfører
-DESCRIPTION:LAU Roskilde\n\nLAU ROSKILDE FÅR BESØG AF ASTA SOPHIE GEORGSE
- N!\n\nFra roepolakkerne til ukrainerne – hvordan har indvandringen forme
- t Danmark?\n\nIndvandring og integration er nogle af de mest omdiskuterede
-  emner i dansk politik. Men indvandring er langt fra et nyt fænomen. Genn
- em mere end 100 år er mennesker kommet til Danmark af vidt forskellige å
- rsager – for at arbejde\, skabe en bedre fremtid eller flygte fra krig.\
- n\nMen hvad kan historien lære os om nutidens udlændingepolitik?\n\nDet 
- skal vi blive meget klogere på\, når LAU Roskilde får besøg af Asta So
- phie Georgsen\, LAU’s udlændinge- og integrationsordfører!\n\nA\n\nhtt
- ps://www.facebook.com/events/1747112496977072/
-CATEGORIES:LAU Roskilde
-LOCATION:Byens hus - Roskilde
-GEO:55.641591306591;12.08017500438
-URL:https://www.facebook.com/events/1747112496977072/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:2959102964489468@lau-kort
 DTSTAMP:20261204T142141Z
 DTSTART:20261210T173000Z
@@ -6094,6 +6072,29 @@ URL:https://www.facebook.com/events/1459773296325222/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:1747112496977072@lau-kort
+DTSTAMP:20261209T060003Z
+DTSTART:20261217T170000Z
+DTEND:20261217T190000Z
+SUMMARY:Oplæg v/ Asta S. Georgsen - Udlændinge- og Integrationsordfører
+DESCRIPTION:LAU Roskilde\n\nLAU ROSKILDE FÅR BESØG AF ASTA SOPHIE GEORGSE
+ N!\n\nFra roepolakkerne til ukrainerne – hvordan har indvandringen forme
+ t Danmark?\n\nIndvandring og integration er nogle af de mest omdiskuterede
+  emner i dansk politik. Men indvandring er langt fra et nyt fænomen. Genn
+ em mere end 100 år er mennesker kommet til Danmark af vidt forskellige å
+ rsager – for at arbejde\, skabe en bedre fremtid eller flygte fra krig.\
+ n\nMen hvad kan historien lære os om nutidens udlændingepolitik?\n\nDet 
+ skal vi blive meget klogere på\, når LAU Roskilde får besøg af Asta So
+ phie Georgsen\, LAU’s udlændinge- og integrationsordfører!\n\nA\n\nhtt
+ ps://www.facebook.com/events/1747112496977072/
+CATEGORIES:LAU Roskilde
+LOCATION:Byens hus - Roskilde\, Stændertorvet 1 D\, 4000 Roskilde\, Denmar
+ k
+GEO:55.641591306591;12.08017500438
+URL:https://www.facebook.com/events/1747112496977072/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:2029863341034375@lau-kort
 DTSTAMP:20261007T191101Z
 DTSTART:20261217T180000Z
@@ -6154,10 +6155,21 @@ UID:1169391449138438@lau-kort
 DTSTAMP:20261207T060003Z
 DTSTART:20261219T160000Z
 DTEND:20261219T180000Z
-SUMMARY:Julefrokost
-DESCRIPTION:LAU Roskilde\n\nMere information senere\n\nhttps://www.facebook
- .com/events/1169391449138438/
+SUMMARY:LAU Roskilde x Hyggeklubben - lidt bedre end en middelmådig julefr
+ okost.
+DESCRIPTION:LAU Roskilde\n\n🎄 LAU Roskilde x Hyggeklubben – lidt bedre
+  end en middelmådig julefrokost 🎄\n\nLAU Roskilde og Hyggeklubben slå
+ r kræfterne sammen til en julefrokost!\n\nVi har sørget for et program i
+  absolut verdensklasse (ifølge os selv):\n\n- Taler\, som måske endda er
+  værd at høre.\n- Underholdende indslag af tvivlsom kvalitet.\n- GRATIS 
+ MAD.\n- GRATIS ALKOHOL.\n- Julestemning i absurd store mængder.\n\nHvor: 
+ Byens hus i Roskilde. lokalet: Under Gulvtæppet.\n\nPris: 0 kr. - ja\, du
+  læste rigtigt.\n\nMax. 30 deltagere (først til mølle)\n\nVI SES TIL ET
+  BRAG AF EN JULEFROKOST! 🎄🥳\n\nhttps://www.facebook.com/events/11693
+ 91449138438/
 CATEGORIES:LAU Roskilde
+LOCATION:Byens hus - Roskilde
+GEO:55.641591306591;12.08017500438
 URL:https://www.facebook.com/events/1169391449138438/
 STATUS:CONFIRMED
 END:VEVENT
@@ -6196,10 +6208,31 @@ DESCRIPTION:LAU Horsens\n\nJulen er kommet! Og det skal vi jo selvfølgelig
  : Horsens Amatør Teater - D. 20/12 kl. 16.00\n\nhttps://www.facebook.com/
  events/1138004849149540/
 CATEGORIES:LAU Horsens
-LOCATION:Horsens Amatør Teater - www.hoat.dk\, Allégade 16B (Indgang fra 
- Håndværkergården (Gratis P-plads))\, 8700 Horsens\, Denmark
+LOCATION:Horsens Amatør Teater - www.hoat.dk
 GEO:55.86552;9.84518
 URL:https://www.facebook.com/events/1138004849149540/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1972682027044447@lau-kort
+DTSTAMP:20261211T060004Z
+DTSTART:20270110T080000Z
+DTEND:20270110T100000Z
+SUMMARY:LAU København tager til Nytårskur & Liberalt Seminar 🇩🇰
+DESCRIPTION:LAU København\n\nStart 2027 i godt liberalt selskab! 🇩🇰\
+ n\nDen 10. januar afholder LAU’s landsforening Nytårskur & Liberalt Sem
+ inar med danskhed som årets tema\, og selvfølgelig tager vi fra LAU Køb
+ enhavn også afsted!\n\nDet bliver en spændende dag med politiske diskuss
+ ioner\, nye perspektiver på danskhed og en god mulighed for at lære LAU
+ ’ere fra hele landet at kende.\n\nEr du ny i LAU\, eller har du endnu ik
+ ke været med til et landsarrangement\, er det her en oplagt mulighed for 
+ at opleve\, hvad der sker uden for lokalforeningen. Vi mødes på Flinthol
+ m Station og følges derind\, så du ikke behøver at tage afsted alene.\n
+ \n\n\nhttps://www.facebook.com/events/1972682027044447/
+CATEGORIES:LAU København
+LOCATION:Flintholm St
+GEO:55.685809097337;12.498738406415
+URL:https://www.facebook.com/events/1972682027044447/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -6208,8 +6241,16 @@ DTSTAMP:20260928T121718Z
 DTSTART:20270110T090000Z
 DTEND:20270110T170000Z
 SUMMARY:Nytårskur og Liberalt Seminar om Danskhed 🇩🇰
-DESCRIPTION:Landsforeningen\n\nMere information følger snarest...\n\nhttps
- ://www.facebook.com/events/2150385339246072/
+DESCRIPTION:Landsforeningen\n\n\nSæt et kæmpe (!) kryds i kalenderen søn
+ dag d. 10. januar\, hvor vi afholder nytårskur og efterfølgende Liberalt
+  Seminar om danskhed. \n\n\n\nUdover LAU’ere har vi inviteret en del and
+ re\, herunder gode folk fra LA\, folkevalgte\, CEPOS etc\,. til nytårskur
+ en\, hvor der vil blive holdt et par taler og være tid til mingling og at
+  skåle i et glas champagne. Det nye år skydes med andre ord i gang!\n\n\
+ nI forlængelse af nytårskuren afholder vi Liberalt Seminar med temaet 
+ “Danskhed”. Her vil dygtige oplægsholdere give deres perspektiv på\,
+  hvordan de definerer danskhed\, samt eventuelle dilemmaer i forbindelse m
+ e\n\nhttps://www.facebook.com/events/2150385339246072/
 CATEGORIES:Landsforeningen
 LOCATION:Landgreven 3\, 1301 København K\, Danmark
 GEO:55.68288;12.58555
