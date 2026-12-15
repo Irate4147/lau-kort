@@ -1193,6 +1193,28 @@ URL:https://www.facebook.com/events/2150385339246072/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:1859479631957308@lau-kort
+DTSTAMP:20261214T060003Z
+DTSTART:20270113T160000Z
+DTEND:20270113T180000Z
+SUMMARY:Bag kulisserne hos Royal Arena | Mød CEO Anders Kjørup
+DESCRIPTION:LAU København\n\nFra verdensstjerner og store koncerter til in
+ ternationale sportsbegivenheder. De fleste kender Royal Arena fra publikum
+ spladserne\, men hvordan ser det egentlig ud på den anden side af scenen?
+  🎤\n\nDen 13. januar inviterer LAU København med bag kulisserne hos Ro
+ yal Arena\, hvor vi får mulighed for at møde arenaens CEO\, Anders Kjør
+ up.\n\nVi får et indblik i forretningen bag Royal Arena\, strategien for 
+ arenaen og arbejdet med at drive et af Danmarks største koncert og events
+ teder.\n\nDerudover får vi en rundvisning i arenaen\, hvor vi kommer tæt
+ tere på det\, der normalt foregår uden for publikums synsfelt\n\nhttps:/
+ /www.facebook.com/events/1859479631957308/
+CATEGORIES:LAU København
+LOCATION:Royal Arena\, Hannemanns Allé 18-20\, 2300 Copenhagen\, Denmark
+GEO:55.625685097871;12.573659420013
+URL:https://www.facebook.com/events/1859479631957308/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:1571024191370316@lau-kort
 DTSTAMP:20260928T121718Z
 DTSTART:20270122T180000Z

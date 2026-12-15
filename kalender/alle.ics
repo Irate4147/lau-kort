@@ -6000,12 +6000,12 @@ UID:2165116267430891@lau-kort
 DTSTAMP:20261123T060004Z
 DTSTART:20261214T170000Z
 DTEND:20261214T190000Z
-SUMMARY:Hvervningsaften med Ezekiel Rohde
+SUMMARY:Hvervningsaften med Oscar Gade
 DESCRIPTION:LAU Nordsjælland\n\nKom til hvervningsaften i Nordsjælland\, 
  og hør om hvervningskonkurrencerne\, præmierne man kan vinde\, og vigtig
- heden af at hverve\, når LAU's landsformand\, Ezekiel Rohde\, kommer og h
- older oplæg. \n\nEfterfølgende står den på hygge og hvervning af nye m
- edlemmer.😊\n\nhttps://www.facebook.com/events/2165116267430891/
+ heden af at hverve\, når LAU's landssekretær\, Oscar Gade\, kommer og ho
+ lder oplæg. \n\nEfterfølgende står den på hygge og hvervning af nye me
+ dlemmer.😊\n\nhttps://www.facebook.com/events/2165116267430891/
 CATEGORIES:LAU Nordsjælland
 LOCATION:KulturStationen\, Humlebæk
 GEO:55.96432;12.53288
@@ -6045,7 +6045,8 @@ DESCRIPTION:LAU Horsens\n\nSå er der planlagt et nyt juleoplæg\, med selv
   Amatør Teater - Den 16/12 kl. 19.15\n\nhttps://www.facebook.com/events/1
  141745295132677/
 CATEGORIES:LAU Horsens
-LOCATION:Horsens Amatør Teater - www.hoat.dk
+LOCATION:Horsens Amatør Teater - www.hoat.dk\, Allégade 16B (Indgang fra 
+ Håndværkergården (Gratis P-plads))\, 8700 Horsens\, Denmark
 GEO:55.86552;9.84518
 URL:https://www.facebook.com/events/1141745295132677/
 STATUS:CONFIRMED
@@ -6190,8 +6191,6 @@ DESCRIPTION:LAU Kronjylland\n\nÅrets juleafslutning i LAU Kronjylland!
   del af foreningen længe\, håber vi\, at du har lyst til at komme og \n\
  nhttps://www.facebook.com/events/1491949499099472/
 CATEGORIES:LAU Kronjylland
-LOCATION:Operaen Randers
-GEO:56.459376682414;10.034218494033
 URL:https://www.facebook.com/events/1491949499099472/
 STATUS:CONFIRMED
 END:VEVENT
@@ -6208,7 +6207,8 @@ DESCRIPTION:LAU Horsens\n\nJulen er kommet! Og det skal vi jo selvfølgelig
  : Horsens Amatør Teater - D. 20/12 kl. 16.00\n\nhttps://www.facebook.com/
  events/1138004849149540/
 CATEGORIES:LAU Horsens
-LOCATION:Horsens Amatør Teater - www.hoat.dk
+LOCATION:Horsens Amatør Teater - www.hoat.dk\, Allégade 16B (Indgang fra 
+ Håndværkergården (Gratis P-plads))\, 8700 Horsens\, Denmark
 GEO:55.86552;9.84518
 URL:https://www.facebook.com/events/1138004849149540/
 STATUS:CONFIRMED
@@ -6258,6 +6258,28 @@ URL:https://www.facebook.com/events/2150385339246072/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:1859479631957308@lau-kort
+DTSTAMP:20261214T060003Z
+DTSTART:20270113T160000Z
+DTEND:20270113T180000Z
+SUMMARY:Bag kulisserne hos Royal Arena | Mød CEO Anders Kjørup
+DESCRIPTION:LAU København\n\nFra verdensstjerner og store koncerter til in
+ ternationale sportsbegivenheder. De fleste kender Royal Arena fra publikum
+ spladserne\, men hvordan ser det egentlig ud på den anden side af scenen?
+  🎤\n\nDen 13. januar inviterer LAU København med bag kulisserne hos Ro
+ yal Arena\, hvor vi får mulighed for at møde arenaens CEO\, Anders Kjør
+ up.\n\nVi får et indblik i forretningen bag Royal Arena\, strategien for 
+ arenaen og arbejdet med at drive et af Danmarks største koncert og events
+ teder.\n\nDerudover får vi en rundvisning i arenaen\, hvor vi kommer tæt
+ tere på det\, der normalt foregår uden for publikums synsfelt\n\nhttps:/
+ /www.facebook.com/events/1859479631957308/
+CATEGORIES:LAU København
+LOCATION:Royal Arena\, Hannemanns Allé 18-20\, 2300 Copenhagen\, Denmark
+GEO:55.625685097871;12.573659420013
+URL:https://www.facebook.com/events/1859479631957308/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:1571024191370316@lau-kort
 DTSTAMP:20260928T121718Z
 DTSTART:20270122T180000Z
@@ -6269,6 +6291,26 @@ CATEGORIES:Landsforeningen
 LOCATION:Skovdalsvej 210\, 9230 Svenstrup J\, Danmark
 GEO:56.91481;9.94449
 URL:https://www.facebook.com/events/1571024191370316/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:29705309495770132@lau-kort
+DTSTAMP:20261214T060003Z
+DTSTART:20270213T140000Z
+DTEND:20270213T160000Z
+SUMMARY:PUBCRAWL MED LAU FREDERIKSBERG
+DESCRIPTION:LAU Frederiksberg\n\nLAU Frederiksberg på pubcrawl 🍻\n\nDag
+ en før valentinsdag tager vi på pubcrawl. Hvis der opstår sød musik\, 
+ er det nok bare pianisten på Café Intime. \n\nLørdag den 13. februar kl
+ . 15.00 mødes vi på Café Postgaarden\, Frederiksberg Allé 4. Derfra ta
+ ger vi på pubcrawl gennem nogle af Frederiksbergs klassiske værtshuse og
+  slutter aftenen på Alléenberg.\n\n🍺 Ruten\n\nCafé Postgaarden → V
+ instue 90 → Café Svejk → Café Intime → Alléenberg\n\nTag en ven m
+ ed\, der endnu ikke er medlem af LAU\, så giver vi den første øl til je
+ r begge!\n\nVi ses på Postgaarden!\n\nhttps://www.facebook.com/events/297
+ 05309495770132/
+CATEGORIES:LAU Frederiksberg
+URL:https://www.facebook.com/events/29705309495770132/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
