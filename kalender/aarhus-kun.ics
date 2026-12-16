@@ -370,4 +370,27 @@ GEO:56.158156699886;10.206086933613
 URL:https://www.facebook.com/events/3973879779421861/
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:1137850642393567@lau-kort
+DTSTAMP:20261216T060003Z
+DTSTART:20261217T180000Z
+DTEND:20261217T200000Z
+SUMMARY:Mellem præsidentmagt og barrikader\, en fortælling om fransk poli
+ tisk kultur V/ Svend Stein
+DESCRIPTION:LAU Aarhus\n\nPå torsdag ville vi for første gang holde et ar
+ rangement i de nye lokaler. \n\nKasseren har tilbudt at holde det første 
+ oplæg om noget der er oppe i tiden. Nemlig Frankrig og i særdeleshed fra
+ nsk politik. \n\nFor hvorfor giver det måske meget god mening at de unge 
+ går på gaden i Frankrig\, og hvad kommer det kommende præsidentvalg til
+  at handle om? Alt dette og mere ville der være svar på i oplægget\, hv
+ or vi ville runde af med en diskussion om den franske politiske situation.
+ \n\nVi glæder os til at se jer alle på torsdag kl 19\, alle er selvfølg
+ elig velkomne\nMvh. LAU Århus' bestyrelse\n\n\n\nhttps://www.facebook.com
+ /events/1137850642393567/
+CATEGORIES:LAU Aarhus
+LOCATION:Klostertorvet 4b 3.sal\, 8000 Aarhus\, Denmark
+GEO:56.15851;10.20668
+URL:https://www.facebook.com/events/1137850642393567/
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

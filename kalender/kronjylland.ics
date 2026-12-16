@@ -710,4 +710,26 @@ GEO:55.87595;9.81748
 URL:https://www.facebook.com/events/913972531764554/
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:1170967035693197@lau-kort
+DTSTAMP:20261216T060003Z
+DTSTART:20270305T160000Z
+DTEND:20270307T160000Z
+SUMMARY:LANDSMØDE 2027
+DESCRIPTION:Landsforeningen\n\nDet er snart tid til årets helt store samli
+ ngspunkt i Liberal Alliances Ungdom! 🥳\n\nFra den 5.-7. marts 2027 hold
+ er vi landsmøde i Bogense\, hvor vi samles fra hele landet til en weekend
+  fyldt med politik\, debat og fællesskab.\n\nWeekenden byder naturligvis 
+ på behandling af politik og vedtægter samt valg af den kommende ledelse.
+ \nMen vi skal også fejre vores fællesskab med fredagsbar\, festlige inds
+ lag fra venner af partiet og ikke mindst årets store gallafest lørdag af
+ ten!\n\nVi har sørget for både overnatning og forplejning\, som er inklu
+ deret i billetprisen.\n(Landsmødet har dog som altid gratis delt\n\nhttps
+ ://www.facebook.com/events/1170967035693197/
+CATEGORIES:Landsforeningen
+LOCATION:Bogense Hallerne\, Kristianslundsvej 2\, 5400 Bogense\, Denmark
+GEO:55.561772186552;10.098752975464
+URL:https://www.facebook.com/events/1170967035693197/
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

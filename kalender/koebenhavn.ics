@@ -1209,7 +1209,7 @@ DESCRIPTION:LAU København\n\nFra verdensstjerner og store koncerter til in
  tere på det\, der normalt foregår uden for publikums synsfelt\n\nhttps:/
  /www.facebook.com/events/1859479631957308/
 CATEGORIES:LAU København
-LOCATION:Royal Arena\, Hannemanns Allé 18-20\, 2300 Copenhagen\, Denmark
+LOCATION:Royal Arena
 GEO:55.625685097871;12.573659420013
 URL:https://www.facebook.com/events/1859479631957308/
 STATUS:CONFIRMED
@@ -1229,6 +1229,49 @@ URL:https://www.facebook.com/events/1571024191370316/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:1506169984783382@lau-kort
+DTSTAMP:20261216T060003Z
+DTSTART:20270127T160000Z
+DTEND:20270127T180000Z
+SUMMARY:LAU København besøger Georgiens ambassade 🇬🇪
+DESCRIPTION:LAU København\n\n🇬🇪 Kom med indenfor på Georgiens ambas
+ sade og mød landets ambassadør!\n\nSom en del af LAU Københavns række 
+ af ambassadebesøg inviterer vi den 27. januar til en spændende aften på
+  Georgiens ambassade.\n\nHvilken rolle spiller Georgien i international po
+ litik? Hvordan ser landet på sit forhold til Europa og Rusland? Og hvorda
+ n navigerer et mindre land i en verden præget af geopolitiske spændinger
+ ?\n\nBesøget giver os en særlig mulighed for at komme tættere på diplo
+ matiets verden\, høre om Georgien fra landets eget perspektiv og stille s
+ pørgsmål direkte til ambassadøren.\n\nInteresserer du dig for intern\n\
+ nhttps://www.facebook.com/events/1506169984783382/
+CATEGORIES:LAU København
+LOCATION:Kalvebod Brygge 45 1560 København V
+GEO:55.665;12.5664
+URL:https://www.facebook.com/events/1506169984783382/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1165216159543262@lau-kort
+DTSTAMP:20261216T060003Z
+DTSTART:20270204T160000Z
+DTEND:20270204T180000Z
+SUMMARY:Diplomati på tæt hold | LAU København besøger Udenrigsministeri
+ et
+DESCRIPTION:LAU København\n\nHvordan navigerer Danmark i en verden præget
+  af stormagtsrivalisering\, internationale konflikter og skiftende allianc
+ er? Og hvordan ser arbejdet med dansk udenrigspolitik egentlig ud bag de l
+ ukkede døre? 🌍\n\nDen 4. februar inviterer LAU København med indenfor
+  i Udenrigsministeriet\, hvor Peter Kaarre Larsen holder oplæg om diploma
+ ti og dansk udenrigspolitik.\n\nMed en verden i konstant forandring\, et 
+ øget internationalt fokus på Grønland\, krigen i Ukraine og et Europa u
+ nder pres er dansk udenrigspolitik mere interessant end nogensinde.\n\nBes
+ øget er en særlig mulighed for at komme tættere på det dip\n\nhttps://
+ www.facebook.com/events/1165216159543262/
+CATEGORIES:LAU København
+URL:https://www.facebook.com/events/1165216159543262/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:913972531764554@lau-kort
 DTSTAMP:20260928T121718Z
 DTSTART:20270226T180000Z
@@ -1240,6 +1283,28 @@ CATEGORIES:Landsforeningen
 LOCATION:Silkeborgvej 37\, 8700 Horsens
 GEO:55.87595;9.81748
 URL:https://www.facebook.com/events/913972531764554/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1170967035693197@lau-kort
+DTSTAMP:20261216T060003Z
+DTSTART:20270305T160000Z
+DTEND:20270307T160000Z
+SUMMARY:LANDSMØDE 2027
+DESCRIPTION:Landsforeningen\n\nDet er snart tid til årets helt store samli
+ ngspunkt i Liberal Alliances Ungdom! 🥳\n\nFra den 5.-7. marts 2027 hold
+ er vi landsmøde i Bogense\, hvor vi samles fra hele landet til en weekend
+  fyldt med politik\, debat og fællesskab.\n\nWeekenden byder naturligvis 
+ på behandling af politik og vedtægter samt valg af den kommende ledelse.
+ \nMen vi skal også fejre vores fællesskab med fredagsbar\, festlige inds
+ lag fra venner af partiet og ikke mindst årets store gallafest lørdag af
+ ten!\n\nVi har sørget for både overnatning og forplejning\, som er inklu
+ deret i billetprisen.\n(Landsmødet har dog som altid gratis delt\n\nhttps
+ ://www.facebook.com/events/1170967035693197/
+CATEGORIES:Landsforeningen
+LOCATION:Bogense Hallerne\, Kristianslundsvej 2\, 5400 Bogense\, Denmark
+GEO:55.561772186552;10.098752975464
+URL:https://www.facebook.com/events/1170967035693197/
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

@@ -564,6 +564,28 @@ URL:https://www.facebook.com/events/2150385339246072/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:1874523683747998@lau-kort
+DTSTAMP:20261216T060003Z
+DTSTART:20270120T180000Z
+DTEND:20270120T200000Z
+SUMMARY:Bobler & Østerssmagning // Nytårskur med LAU Frederiksberg 🍾
+ 🦪
+DESCRIPTION:LAU Frederiksberg\n\nNytårskur med bobler og østers 🥂🦪\
+ n\nLAU Frederiksberg inviterer til nytårskur! Vi skåler for det nye år 
+ og smager på særligt udvalgte østers fra HAV\, som Birgir tager med. Un
+ dervejs præsenterer han de forskellige østers og fortæller\, hvad der k
+ endetegner dem\, vi smager.\n\n📅 Onsdag den 20. januar 2027 kl. 19.00\n
+ 📍 Adressen bliver opdateret her i begivenheden\n💸 Det koster 50 kr. 
+ at deltage\n\nDu tilmelder dig ved at overføre 50 kr. til LAU Frederiksbe
+ rgs MobilePay Box 7746ZA og skrive “Nytårskur” i kommentaren.\n\nVi g
+ læder os til at skåle det nye år ind med jer!\n\nhttps://www.facebook.c
+ om/events/1874523683747998/
+CATEGORIES:LAU Frederiksberg
+LOCATION:TBA
+URL:https://www.facebook.com/events/1874523683747998/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:1571024191370316@lau-kort
 DTSTAMP:20260928T121718Z
 DTSTART:20270122T180000Z
@@ -598,6 +620,28 @@ URL:https://www.facebook.com/events/29705309495770132/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:1672252857635047@lau-kort
+DTSTAMP:20261216T060003Z
+DTSTART:20270218T180000Z
+DTEND:20270218T200000Z
+SUMMARY:Belarus - kampen for demokrati og livet i eksil v. TALAKA
+DESCRIPTION:LAU Frederiksberg\n\nHvordan fortsætter kampen for et frit og 
+ demokratisk Belarus\, når man har måttet forlade sit land?\n\nTorsdag de
+ n 18. februar inviterer LAU Frederiksberg til et oplæg med Natallia Klüv
+ er og Helga Somava\, nuværende og tidligere forperson for Talaka – Venn
+ er af Belarus i Danmark.\n\nDe vil gøre os klogere på den politiske situ
+ ation i Belarus og fortælle om de udfordringer\, belarusere møder i eksi
+ l i Danmark og resten af Europa. Vi skal også høre om Talakas arbejde og
+  om\, hvordan civilsamfundet og det internationale samfund kan støtte kam
+ pen for frihed og demokrati i Belarus.\n\n📅 Torsdag den 18. febru\n\nht
+ tps://www.facebook.com/events/1672252857635047/
+CATEGORIES:LAU Frederiksberg
+LOCATION:Bülowshallen
+GEO:55.68212;12.54502
+URL:https://www.facebook.com/events/1672252857635047/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:913972531764554@lau-kort
 DTSTAMP:20260928T121718Z
 DTSTART:20270226T180000Z
@@ -609,6 +653,28 @@ CATEGORIES:Landsforeningen
 LOCATION:Silkeborgvej 37\, 8700 Horsens
 GEO:55.87595;9.81748
 URL:https://www.facebook.com/events/913972531764554/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1170967035693197@lau-kort
+DTSTAMP:20261216T060003Z
+DTSTART:20270305T160000Z
+DTEND:20270307T160000Z
+SUMMARY:LANDSMØDE 2027
+DESCRIPTION:Landsforeningen\n\nDet er snart tid til årets helt store samli
+ ngspunkt i Liberal Alliances Ungdom! 🥳\n\nFra den 5.-7. marts 2027 hold
+ er vi landsmøde i Bogense\, hvor vi samles fra hele landet til en weekend
+  fyldt med politik\, debat og fællesskab.\n\nWeekenden byder naturligvis 
+ på behandling af politik og vedtægter samt valg af den kommende ledelse.
+ \nMen vi skal også fejre vores fællesskab med fredagsbar\, festlige inds
+ lag fra venner af partiet og ikke mindst årets store gallafest lørdag af
+ ten!\n\nVi har sørget for både overnatning og forplejning\, som er inklu
+ deret i billetprisen.\n(Landsmødet har dog som altid gratis delt\n\nhttps
+ ://www.facebook.com/events/1170967035693197/
+CATEGORIES:Landsforeningen
+LOCATION:Bogense Hallerne\, Kristianslundsvej 2\, 5400 Bogense\, Denmark
+GEO:55.561772186552;10.098752975464
+URL:https://www.facebook.com/events/1170967035693197/
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

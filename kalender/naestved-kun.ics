@@ -389,4 +389,24 @@ GEO:55.22962;11.76326
 URL:https://www.facebook.com/events/2029863341034375/
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:1706623114289811@lau-kort
+DTSTAMP:20261216T060003Z
+DTSTART:20270114T180000Z
+DTEND:20270114T200000Z
+SUMMARY:Oplæg v. Retsordfører Nicolai Melholt
+DESCRIPTION:LAU Næstved\n\nHvor liberal er du egentlig? \n\nVi tager fat p
+ å nogle af LAU’s mest kontroversielle retspolitiske holdninger og sætt
+ er jeres principper på prøve. Skal våbenlovgivningen liberaliseres? Og 
+ bør sexdukker lovliggøres? \n\nKom med til hvad der nok skal blive et sp
+ ændende oplæg\, hvor vi udfordrer grænserne for liberalismen og Nicolai
+  Redegøre for hvorfor vi mener det vi gør\, og hvordan det hænger samme
+ n med liberalisme.\n\nNB: Anderledes adresse ift vores sædvanlige arrange
+ menter.\n\nhttps://www.facebook.com/events/1706623114289811/
+CATEGORIES:LAU Næstved
+LOCATION:Slagelsevej 11F 1.th\, 4700 Næstved\, Danmark
+GEO:55.22962;11.75296
+URL:https://www.facebook.com/events/1706623114289811/
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

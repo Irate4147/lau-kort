@@ -6045,8 +6045,7 @@ DESCRIPTION:LAU Horsens\n\nSå er der planlagt et nyt juleoplæg\, med selv
   Amatør Teater - Den 16/12 kl. 19.15\n\nhttps://www.facebook.com/events/1
  141745295132677/
 CATEGORIES:LAU Horsens
-LOCATION:Horsens Amatør Teater - www.hoat.dk\, Allégade 16B (Indgang fra 
- Håndværkergården (Gratis P-plads))\, 8700 Horsens\, Denmark
+LOCATION:Horsens Amatør Teater - www.hoat.dk
 GEO:55.86552;9.84518
 URL:https://www.facebook.com/events/1141745295132677/
 STATUS:CONFIRMED
@@ -6089,10 +6088,32 @@ DESCRIPTION:LAU Roskilde\n\nLAU ROSKILDE FÅR BESØG AF ASTA SOPHIE GEORGSE
  phie Georgsen\, LAU’s udlændinge- og integrationsordfører!\n\nA\n\nhtt
  ps://www.facebook.com/events/1747112496977072/
 CATEGORIES:LAU Roskilde
-LOCATION:Byens hus - Roskilde\, Stændertorvet 1 D\, 4000 Roskilde\, Denmar
- k
+LOCATION:Byens hus - Roskilde
 GEO:55.641591306591;12.08017500438
 URL:https://www.facebook.com/events/1747112496977072/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1137850642393567@lau-kort
+DTSTAMP:20261216T060003Z
+DTSTART:20261217T180000Z
+DTEND:20261217T200000Z
+SUMMARY:Mellem præsidentmagt og barrikader\, en fortælling om fransk poli
+ tisk kultur V/ Svend Stein
+DESCRIPTION:LAU Aarhus\n\nPå torsdag ville vi for første gang holde et ar
+ rangement i de nye lokaler. \n\nKasseren har tilbudt at holde det første 
+ oplæg om noget der er oppe i tiden. Nemlig Frankrig og i særdeleshed fra
+ nsk politik. \n\nFor hvorfor giver det måske meget god mening at de unge 
+ går på gaden i Frankrig\, og hvad kommer det kommende præsidentvalg til
+  at handle om? Alt dette og mere ville der være svar på i oplægget\, hv
+ or vi ville runde af med en diskussion om den franske politiske situation.
+ \n\nVi glæder os til at se jer alle på torsdag kl 19\, alle er selvfølg
+ elig velkomne\nMvh. LAU Århus' bestyrelse\n\n\n\nhttps://www.facebook.com
+ /events/1137850642393567/
+CATEGORIES:LAU Aarhus
+LOCATION:Klostertorvet 4b 3.sal\, 8000 Aarhus\, Denmark
+GEO:56.15851;10.20668
+URL:https://www.facebook.com/events/1137850642393567/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -6123,10 +6144,13 @@ DTSTAMP:20261106T060003Z
 DTSTART:20261217T180000Z
 DTEND:20261217T200000Z
 SUMMARY:Juleafslutning med social- og sundhedsordfører: David Klausen
-DESCRIPTION:LAU Nordkøbenhavn\n\nJuleafslutning med et oplæg fra vores so
- cial- og sundhedsordfører og æbleskiver og gløgg\n\nhttps://www.faceboo
- k.com/events/4768254920081901/
+DESCRIPTION:LAU Nordkøbenhavn\n\nOBS. Lokationen er ændret til Engelsborg
+ skolen i Lyngby.\nHvis man har brug for et lift fra stationen\, så skriv.
+ \nJuleafslutning med et oplæg fra vores social- og sundhedsordfører og 
+ æbleskiver og gløgg\n\nhttps://www.facebook.com/events/4768254920081901/
 CATEGORIES:LAU Nordkøbenhavn
+LOCATION:Engelsborgskolen
+GEO:55.7659;12.4915
 URL:https://www.facebook.com/events/4768254920081901/
 STATUS:CONFIRMED
 END:VEVENT
@@ -6274,9 +6298,51 @@ DESCRIPTION:LAU København\n\nFra verdensstjerner og store koncerter til in
  tere på det\, der normalt foregår uden for publikums synsfelt\n\nhttps:/
  /www.facebook.com/events/1859479631957308/
 CATEGORIES:LAU København
-LOCATION:Royal Arena\, Hannemanns Allé 18-20\, 2300 Copenhagen\, Denmark
+LOCATION:Royal Arena
 GEO:55.625685097871;12.573659420013
 URL:https://www.facebook.com/events/1859479631957308/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1706623114289811@lau-kort
+DTSTAMP:20261216T060003Z
+DTSTART:20270114T180000Z
+DTEND:20270114T200000Z
+SUMMARY:Oplæg v. Retsordfører Nicolai Melholt
+DESCRIPTION:LAU Næstved\n\nHvor liberal er du egentlig? \n\nVi tager fat p
+ å nogle af LAU’s mest kontroversielle retspolitiske holdninger og sætt
+ er jeres principper på prøve. Skal våbenlovgivningen liberaliseres? Og 
+ bør sexdukker lovliggøres? \n\nKom med til hvad der nok skal blive et sp
+ ændende oplæg\, hvor vi udfordrer grænserne for liberalismen og Nicolai
+  Redegøre for hvorfor vi mener det vi gør\, og hvordan det hænger samme
+ n med liberalisme.\n\nNB: Anderledes adresse ift vores sædvanlige arrange
+ menter.\n\nhttps://www.facebook.com/events/1706623114289811/
+CATEGORIES:LAU Næstved
+LOCATION:Slagelsevej 11F 1.th\, 4700 Næstved\, Danmark
+GEO:55.22962;11.75296
+URL:https://www.facebook.com/events/1706623114289811/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1874523683747998@lau-kort
+DTSTAMP:20261216T060003Z
+DTSTART:20270120T180000Z
+DTEND:20270120T200000Z
+SUMMARY:Bobler & Østerssmagning // Nytårskur med LAU Frederiksberg 🍾
+ 🦪
+DESCRIPTION:LAU Frederiksberg\n\nNytårskur med bobler og østers 🥂🦪\
+ n\nLAU Frederiksberg inviterer til nytårskur! Vi skåler for det nye år 
+ og smager på særligt udvalgte østers fra HAV\, som Birgir tager med. Un
+ dervejs præsenterer han de forskellige østers og fortæller\, hvad der k
+ endetegner dem\, vi smager.\n\n📅 Onsdag den 20. januar 2027 kl. 19.00\n
+ 📍 Adressen bliver opdateret her i begivenheden\n💸 Det koster 50 kr. 
+ at deltage\n\nDu tilmelder dig ved at overføre 50 kr. til LAU Frederiksbe
+ rgs MobilePay Box 7746ZA og skrive “Nytårskur” i kommentaren.\n\nVi g
+ læder os til at skåle det nye år ind med jer!\n\nhttps://www.facebook.c
+ om/events/1874523683747998/
+CATEGORIES:LAU Frederiksberg
+LOCATION:TBA
+URL:https://www.facebook.com/events/1874523683747998/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -6291,6 +6357,49 @@ CATEGORIES:Landsforeningen
 LOCATION:Skovdalsvej 210\, 9230 Svenstrup J\, Danmark
 GEO:56.91481;9.94449
 URL:https://www.facebook.com/events/1571024191370316/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1506169984783382@lau-kort
+DTSTAMP:20261216T060003Z
+DTSTART:20270127T160000Z
+DTEND:20270127T180000Z
+SUMMARY:LAU København besøger Georgiens ambassade 🇬🇪
+DESCRIPTION:LAU København\n\n🇬🇪 Kom med indenfor på Georgiens ambas
+ sade og mød landets ambassadør!\n\nSom en del af LAU Københavns række 
+ af ambassadebesøg inviterer vi den 27. januar til en spændende aften på
+  Georgiens ambassade.\n\nHvilken rolle spiller Georgien i international po
+ litik? Hvordan ser landet på sit forhold til Europa og Rusland? Og hvorda
+ n navigerer et mindre land i en verden præget af geopolitiske spændinger
+ ?\n\nBesøget giver os en særlig mulighed for at komme tættere på diplo
+ matiets verden\, høre om Georgien fra landets eget perspektiv og stille s
+ pørgsmål direkte til ambassadøren.\n\nInteresserer du dig for intern\n\
+ nhttps://www.facebook.com/events/1506169984783382/
+CATEGORIES:LAU København
+LOCATION:Kalvebod Brygge 45 1560 København V
+GEO:55.665;12.5664
+URL:https://www.facebook.com/events/1506169984783382/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1165216159543262@lau-kort
+DTSTAMP:20261216T060003Z
+DTSTART:20270204T160000Z
+DTEND:20270204T180000Z
+SUMMARY:Diplomati på tæt hold | LAU København besøger Udenrigsministeri
+ et
+DESCRIPTION:LAU København\n\nHvordan navigerer Danmark i en verden præget
+  af stormagtsrivalisering\, internationale konflikter og skiftende allianc
+ er? Og hvordan ser arbejdet med dansk udenrigspolitik egentlig ud bag de l
+ ukkede døre? 🌍\n\nDen 4. februar inviterer LAU København med indenfor
+  i Udenrigsministeriet\, hvor Peter Kaarre Larsen holder oplæg om diploma
+ ti og dansk udenrigspolitik.\n\nMed en verden i konstant forandring\, et 
+ øget internationalt fokus på Grønland\, krigen i Ukraine og et Europa u
+ nder pres er dansk udenrigspolitik mere interessant end nogensinde.\n\nBes
+ øget er en særlig mulighed for at komme tættere på det dip\n\nhttps://
+ www.facebook.com/events/1165216159543262/
+CATEGORIES:LAU København
+URL:https://www.facebook.com/events/1165216159543262/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -6314,6 +6423,28 @@ URL:https://www.facebook.com/events/29705309495770132/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:1672252857635047@lau-kort
+DTSTAMP:20261216T060003Z
+DTSTART:20270218T180000Z
+DTEND:20270218T200000Z
+SUMMARY:Belarus - kampen for demokrati og livet i eksil v. TALAKA
+DESCRIPTION:LAU Frederiksberg\n\nHvordan fortsætter kampen for et frit og 
+ demokratisk Belarus\, når man har måttet forlade sit land?\n\nTorsdag de
+ n 18. februar inviterer LAU Frederiksberg til et oplæg med Natallia Klüv
+ er og Helga Somava\, nuværende og tidligere forperson for Talaka – Venn
+ er af Belarus i Danmark.\n\nDe vil gøre os klogere på den politiske situ
+ ation i Belarus og fortælle om de udfordringer\, belarusere møder i eksi
+ l i Danmark og resten af Europa. Vi skal også høre om Talakas arbejde og
+  om\, hvordan civilsamfundet og det internationale samfund kan støtte kam
+ pen for frihed og demokrati i Belarus.\n\n📅 Torsdag den 18. febru\n\nht
+ tps://www.facebook.com/events/1672252857635047/
+CATEGORIES:LAU Frederiksberg
+LOCATION:Bülowshallen
+GEO:55.68212;12.54502
+URL:https://www.facebook.com/events/1672252857635047/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:913972531764554@lau-kort
 DTSTAMP:20260928T121718Z
 DTSTART:20270226T180000Z
@@ -6325,6 +6456,28 @@ CATEGORIES:Landsforeningen
 LOCATION:Silkeborgvej 37\, 8700 Horsens
 GEO:55.87595;9.81748
 URL:https://www.facebook.com/events/913972531764554/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1170967035693197@lau-kort
+DTSTAMP:20261216T060003Z
+DTSTART:20270305T160000Z
+DTEND:20270307T160000Z
+SUMMARY:LANDSMØDE 2027
+DESCRIPTION:Landsforeningen\n\nDet er snart tid til årets helt store samli
+ ngspunkt i Liberal Alliances Ungdom! 🥳\n\nFra den 5.-7. marts 2027 hold
+ er vi landsmøde i Bogense\, hvor vi samles fra hele landet til en weekend
+  fyldt med politik\, debat og fællesskab.\n\nWeekenden byder naturligvis 
+ på behandling af politik og vedtægter samt valg af den kommende ledelse.
+ \nMen vi skal også fejre vores fællesskab med fredagsbar\, festlige inds
+ lag fra venner af partiet og ikke mindst årets store gallafest lørdag af
+ ten!\n\nVi har sørget for både overnatning og forplejning\, som er inklu
+ deret i billetprisen.\n(Landsmødet har dog som altid gratis delt\n\nhttps
+ ://www.facebook.com/events/1170967035693197/
+CATEGORIES:Landsforeningen
+LOCATION:Bogense Hallerne\, Kristianslundsvej 2\, 5400 Bogense\, Denmark
+GEO:55.561772186552;10.098752975464
+URL:https://www.facebook.com/events/1170967035693197/
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

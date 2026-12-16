@@ -666,6 +666,29 @@ URL:https://www.facebook.com/events/3973879779421861/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:1137850642393567@lau-kort
+DTSTAMP:20261216T060003Z
+DTSTART:20261217T180000Z
+DTEND:20261217T200000Z
+SUMMARY:Mellem præsidentmagt og barrikader\, en fortælling om fransk poli
+ tisk kultur V/ Svend Stein
+DESCRIPTION:LAU Aarhus\n\nPå torsdag ville vi for første gang holde et ar
+ rangement i de nye lokaler. \n\nKasseren har tilbudt at holde det første 
+ oplæg om noget der er oppe i tiden. Nemlig Frankrig og i særdeleshed fra
+ nsk politik. \n\nFor hvorfor giver det måske meget god mening at de unge 
+ går på gaden i Frankrig\, og hvad kommer det kommende præsidentvalg til
+  at handle om? Alt dette og mere ville der være svar på i oplægget\, hv
+ or vi ville runde af med en diskussion om den franske politiske situation.
+ \n\nVi glæder os til at se jer alle på torsdag kl 19\, alle er selvfølg
+ elig velkomne\nMvh. LAU Århus' bestyrelse\n\n\n\nhttps://www.facebook.com
+ /events/1137850642393567/
+CATEGORIES:LAU Aarhus
+LOCATION:Klostertorvet 4b 3.sal\, 8000 Aarhus\, Denmark
+GEO:56.15851;10.20668
+URL:https://www.facebook.com/events/1137850642393567/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:2150385339246072@lau-kort
 DTSTAMP:20260928T121718Z
 DTSTART:20270110T090000Z
@@ -713,6 +736,28 @@ CATEGORIES:Landsforeningen
 LOCATION:Silkeborgvej 37\, 8700 Horsens
 GEO:55.87595;9.81748
 URL:https://www.facebook.com/events/913972531764554/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1170967035693197@lau-kort
+DTSTAMP:20261216T060003Z
+DTSTART:20270305T160000Z
+DTEND:20270307T160000Z
+SUMMARY:LANDSMØDE 2027
+DESCRIPTION:Landsforeningen\n\nDet er snart tid til årets helt store samli
+ ngspunkt i Liberal Alliances Ungdom! 🥳\n\nFra den 5.-7. marts 2027 hold
+ er vi landsmøde i Bogense\, hvor vi samles fra hele landet til en weekend
+  fyldt med politik\, debat og fællesskab.\n\nWeekenden byder naturligvis 
+ på behandling af politik og vedtægter samt valg af den kommende ledelse.
+ \nMen vi skal også fejre vores fællesskab med fredagsbar\, festlige inds
+ lag fra venner af partiet og ikke mindst årets store gallafest lørdag af
+ ten!\n\nVi har sørget for både overnatning og forplejning\, som er inklu
+ deret i billetprisen.\n(Landsmødet har dog som altid gratis delt\n\nhttps
+ ://www.facebook.com/events/1170967035693197/
+CATEGORIES:Landsforeningen
+LOCATION:Bogense Hallerne\, Kristianslundsvej 2\, 5400 Bogense\, Denmark
+GEO:55.561772186552;10.098752975464
+URL:https://www.facebook.com/events/1170967035693197/
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
